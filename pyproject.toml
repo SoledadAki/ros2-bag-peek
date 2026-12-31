@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ros2-bag-peek"
+version = "0.1.0"
+description = "Zero-dependency Python CLI to inspect ROS 2 rosbag2 (.db3) topics, Hz rates, bandwidth, and frame-drop gaps without installing ROS 2."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "SoledadAki" }]
+keywords = ["ros2", "rosbag2", "slam", "robotics", "sqlite", "cli"]
+
+[project.scripts]
+ros2-bag-peek = "ros2_bag_peek.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
